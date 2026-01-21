@@ -1,0 +1,177 @@
+---
+---
+
+<header>
+	<nav>
+		<div class="logo">
+			<a href="/">Sergio Inostroza</a>
+		</div>
+		<button class="menu-toggle" aria-label="Toggle menu">
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+		<ul class="nav-links">
+			<li><a href="#about">Perfil</a></li>
+			<li><a href="#experience">Experiencia</a></li>
+			<li><a href="#projects">Proyectos</a></li>
+			<li><a href="#contact">Contacto</a></li>
+		</ul>
+	</nav>
+</header>
+
+<script>
+	const menuToggle = document.querySelector('.menu-toggle');
+	const navLinks = document.querySelector('.nav-links');
+	
+	menuToggle?.addEventListener('click', () => {
+		navLinks?.classList.toggle('active');
+		menuToggle?.classList.toggle('active');
+	});
+
+	// Cerrar menú al hacer click en un link
+	document.querySelectorAll('.nav-links a').forEach(link => {
+		link.addEventListener('click', () => {
+			navLinks?.classList.remove('active');
+			menuToggle?.classList.remove('active');
+		});
+	});
+</script>
+
+<style>
+	header {
+		position: fixed;
+		top: 0;
+		width: 100%;
+		padding: 1.5rem 5%;
+		background: rgba(15, 23, 42, 0.95);
+		backdrop-filter: blur(10px);
+		z-index: 1000;
+		border-bottom: 1px solid rgba(71, 85, 105, 0.3);
+	}
+
+	nav {
+		max-width: 1200px;
+		margin: 0 auto;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	.logo a {
+		font-size: 1.3rem;
+		font-weight: 600;
+		color: #fff;
+		text-decoration: none;
+		display: flex;
+		align-items: center;
+		gap: 0.5rem;
+		transition: color 0.3s;
+	}
+
+	.logo a:hover {
+		color: #3b82f6;
+	}
+
+	.logo-icon {
+		font-size: 1.5rem;
+	}
+
+	.nav-links {
+		display: flex;
+		gap: 2rem;
+		list-style: none;
+	}
+
+	.nav-links a {
+		color: #e5e7eb;
+		text-decoration: none;
+		transition: color 0.3s;
+		font-weight: 500;
+		position: relative;
+	}
+
+	.nav-links a::after {
+		content: '';
+		position: absolute;
+		bottom: -5px;
+		left: 0;
+		width: 0;
+		height: 2px;
+		background: #3b82f6;
+		transition: width 0.3s;
+	}
+
+	.nav-links a:hover {
+		color: #3b82f6;
+	}
+
+	.nav-links a:hover::after {
+		width: 100%;
+	}
+
+	.menu-toggle {
+		display: none;
+		flex-direction: column;
+		gap: 5px;
+		background: none;
+		border: none;
+		cursor: pointer;
+		padding: 0.5rem;
+	}
+
+	.menu-toggle span {
+		width: 25px;
+		height: 3px;
+		background: #e5e7eb;
+		border-radius: 3px;
+		transition: all 0.3s;
+	}
+
+	.menu-toggle.active span:nth-child(1) {
+		transform: rotate(45deg) translate(8px, 8px);
+	}
+
+	.menu-toggle.active span:nth-child(2) {
+		opacity: 0;
+	}
+
+	.menu-toggle.active span:nth-child(3) {
+		transform: rotate(-45deg) translate(7px, -7px);
+	}
+
+	@media (max-width: 768px) {
+		.menu-toggle {
+			display: flex;
+		}
+
+		.nav-links {
+			position: fixed;
+			top: 70px;
+			right: -100%;
+			flex-direction: column;
+			background: rgba(15, 23, 42, 0.98);
+			backdrop-filter: blur(10px);
+			width: 70%;
+			max-width: 300px;
+			height: calc(100vh - 70px);
+			padding: 2rem;
+			gap: 2rem;
+			transition: right 0.3s ease;
+			border-left: 1px solid rgba(71, 85, 105, 0.3);
+		}
+
+		.nav-links.active {
+			right: 0;
+		}
+
+		.nav-links a {
+			font-size: 1.1rem;
+			padding: 0.5rem 0;
+		}
+
+		.nav-links a::after {
+			bottom: 0;
+		}
+	}
+</style>

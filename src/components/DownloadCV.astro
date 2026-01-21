@@ -1,0 +1,82 @@
+---
+---
+
+<section id="cv-section">
+	<div class="container">
+		<div class="cv-card">
+			<div class="cv-content">
+				<h3>¿Quieres saber más?</h3>
+				<p>Descarga mi CV completo en formato PDF</p>
+			</div>
+			<a href="/cv-sergio-inostroza.pdf" download class="btn-download">
+				<span class="icon">📄</span>
+				Descargar CV
+			</a>
+		</div>
+	</div>
+</section>
+
+<style>
+	#cv-section {
+		padding: 4rem 2rem;
+		background: rgba(30, 41, 59, 0.3);
+	}
+
+	.container {
+		max-width: 800px;
+		margin: 0 auto;
+	}
+
+	.cv-card {
+		background: rgba(30, 41, 59, 0.5);
+		padding: 3rem;
+		border-radius: 12px;
+		border: 1px solid rgba(71, 85, 105, 0.3);
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 2rem;
+		flex-wrap: wrap;
+	}
+
+	.cv-content h3 {
+		font-size: 1.8rem;
+		color: #f1f5f9;
+		margin-bottom: 0.5rem;
+	}
+
+	.cv-content p {
+		color: #94a3b8;
+		font-size: 1.05rem;
+	}
+
+	.btn-download {
+		padding: 1rem 2rem;
+		background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+		color: #fff;
+		text-decoration: none;
+		border-radius: 8px;
+		font-weight: 600;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.5rem;
+		transition: all 0.3s;
+		box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+	}
+
+	.btn-download:hover {
+		transform: translateY(-2px);
+		box-shadow: 0 6px 25px rgba(59, 130, 246, 0.5);
+	}
+
+	.icon {
+		font-size: 1.3rem;
+	}
+
+	@media (max-width: 768px) {
+		.cv-card {
+			flex-direction: column;
+			text-align: center;
+		}
+	}
+</style>

@@ -1,0 +1,131 @@
+---
+---
+
+<section id="about">
+	<div class="container">
+		<h2 class="section-title">Sobre mí</h2>
+		<div class="about-content">
+			<div class="about-text">
+				<p>
+					Soy Ingeniero Civil Informático con experiencia en desarrollo de software empresarial. 
+					Me especializo en crear soluciones escalables y mantenibles utilizando las mejores prácticas 
+					de la industria.
+				</p>
+				<p>
+					A lo largo de mi carrera, he trabajado en diversos proyectos empresariales, desde sistemas 
+					ERP para corredoras de bolsa hasta plataformas de gestión forestal. Mi enfoque siempre ha 
+					sido entregar código de calidad que resuelva problemas reales del negocio.
+				</p>
+				<p>
+					Actualmente trabajo como Desarrollador Líder, donde lidero el desarrollo fullstack de 
+					aplicaciones empresariales, implemento pipelines CI/CD y optimizo el rendimiento de sistemas críticos.
+				</p>
+			</div>
+			<div class="skills-section">
+				<div class="skill-category">
+					<h3>Frontend</h3>
+					<div class="skills-list">
+						<span>React</span>
+						<span>TypeScript</span>
+						<span>Redux</span>
+						<span>Angular</span>
+					</div>
+				</div>
+				<div class="skill-category">
+					<h3>Backend</h3>
+					<div class="skills-list">
+						<span>Laravel</span>
+						<span>PHP</span>
+						<span>Node.js</span>
+						<span>PostgreSQL</span>
+						<span>MySQL</span>
+					</div>
+				</div>
+				<div class="skill-category">
+					<h3>DevOps & Tools</h3>
+					<div class="skills-list">
+						<span>Docker</span>
+						<span>GitLab CI/CD</span>
+						<span>AWS</span>
+						<span>Redis</span>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<style>
+	#about {
+		padding: 100px 5%;
+		background: #1e293b;
+	}
+
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	.section-title {
+		font-size: 2.5rem;
+		color: #3b82f6;
+		margin-bottom: 3rem;
+		position: relative;
+		padding-bottom: 1rem;
+	}
+
+	.section-title::after {
+		content: '';
+		position: absolute;
+		bottom: 0;
+		left: 0;
+		width: 60px;
+		height: 3px;
+		background: #3b82f6;
+	}
+
+	.about-content {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+	}
+
+	.about-text p {
+		color: #94a3b8;
+		line-height: 1.8;
+		margin-bottom: 1.5rem;
+		font-size: 1.05rem;
+	}
+
+	.skill-category {
+		margin-bottom: 2rem;
+	}
+
+	.skill-category h3 {
+		color: #cbd5e1;
+		margin-bottom: 1rem;
+		font-size: 1.2rem;
+	}
+
+	.skills-list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.8rem;
+	}
+
+	.skills-list span {
+		padding: 0.5rem 1rem;
+		background: rgba(59, 130, 246, 0.1);
+		color: #3b82f6;
+		border-radius: 6px;
+		font-size: 0.9rem;
+		border: 1px solid rgba(59, 130, 246, 0.2);
+	}
+
+	@media (max-width: 968px) {
+		.about-content {
+			grid-template-columns: 1fr;
+			gap: 2rem;
+		}
+	}
+</style>
